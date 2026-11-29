@@ -1,2 +1,11 @@
-# complaint-classifier
-Classify consumer complaints into 5 categories using SimpleRNN, LSTM, GRU and DistilBERT, with a Gradio app
+# Complaint Classifier
+
+Classifies consumer complaints into 5 categories using NLP.
+
+Compares 4 models (SimpleRNN, LSTM, GRU and DistilBERT) and deploys the best one as a Gradio app.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahmedelbadry1/complaint-classifier/blob/main/complaint_classifier.ipynb)
+
+## How to run
+
+Open the notebook in Google Colab, pick a GPU runtime and run all cells. The dataset downloads automatically.
